@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/c/Users/Administrator/.cargo/bin:$PATH\" && cd \"D:\\\\develop\\\\code\\\\subject\\\\tool\\\\programmer-cleaner\" && npm run tauri dev)",
+      "Bash(export PATH=\"/c/Users/Administrator/.cargo/bin:$PATH\" && cd \"D:\\\\develop\\\\code\\\\subject\\\\tool\\\\programmer-cleaner\" && npm run tauri build)"
+    ]
+  }
+}
